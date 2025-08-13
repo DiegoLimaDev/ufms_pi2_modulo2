@@ -7,12 +7,11 @@ import Card from '../components/Card';
 import theme from '../styles/theme';
 
 const Home = () => {
-  const url = 'https://jsonplaceholder.typicode.com/todos';
+  const url = 'https://dummyjson.com/products?limit=20';
   const [data, setData] = useState([]);
 
   const getData = async () => {
-    await axios.get(url).then((res) => setData(res.data));
-    console.log(data);
+    await axios.get(url).then((res) => setData(res.data.products));
   };
 
   useEffect(() => {

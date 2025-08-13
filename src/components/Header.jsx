@@ -1,5 +1,4 @@
 import { Box, Typography } from '@mui/material';
-import React from 'react';
 import theme from '../styles/theme';
 
 const Header = () => {
@@ -14,7 +13,7 @@ const Header = () => {
         fontSize={theme.sizes.small}
         textAlign={'center'}
       >
-        Oficina React
+        Projeto Integrador II - Módulo 2
       </Typography>
     </Box>
   );
