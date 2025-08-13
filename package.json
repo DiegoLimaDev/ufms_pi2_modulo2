@@ -1,5 +1,5 @@
 {
-  "name": "oficina-ete-pd",
+  "name": "pi2-modulo2",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -41,5 +41,5 @@
     "vite": "^6.3.1",
     "vite-plugin-eslint": "^1.8.1"
   },
-  "homepage": "https://diegolimadev.github.io/Oficina_react_ETE-PD/"
+  "homepage": "https://diegolimadev.github.io/ufms_pi2_modulo2/"
 }
